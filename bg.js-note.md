@@ -6,6 +6,18 @@
 ## [question bg_js_06] what is the =>?
 ## [question bg_js_07] what is the JSON.parse()?
 ## [question bg_js_08] what is the JSON.stringify()?
+### [JSON.stringify()](https://www.w3schools.com/js/js_json_stringify.asp)
+- A common use of JSON is to exchange data to/from a web server.
+- When sending data to a web server, the data has to be a string.
+- Convert a JavaScript object into a string with JSON.stringify().
+
+> input
+`{ name: "John", age: 30, city: "New York" }`
+
+> output
+`{"name":"John","age":30,"city":"New York"}`
+
+[Example](https://www.w3schools.com/js/tryit.asp?filename=tryjson_stringify)
 ## [question bg_js_09] what is the navigator.geolocation.getCurrentPosition?
 
 ### [navigator](https://www.w3schools.com/jsref/obj_navigator.asp)
