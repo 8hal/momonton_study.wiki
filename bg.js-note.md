@@ -7,3 +7,8 @@
 ### [question bg_js_07] what is the JSON.parse()?
 ### [question bg_js_08] what is the JSON.stringify()?
 ### [question bg_js_09] what is the navigator.geolocation.getCurrentPosition?
+https://www.w3schools.com/jsref/obj_navigator.asp
+- The navigator object contains information about the browser.
+
+
+
