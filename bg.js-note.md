@@ -9,6 +9,8 @@
 ### [question bg_js_09] what is the navigator.geolocation.getCurrentPosition?
 https://www.w3schools.com/jsref/obj_navigator.asp
 - The navigator object contains information about the browser.
+https://www.w3schools.com/jsref/prop_nav_geolocation.asp
+- The geolocation property returns a [Geolocation object](https://www.w3schools.com/jsref/obj_geolocation.asp)that can be used to locate the user's position
 
 
 
