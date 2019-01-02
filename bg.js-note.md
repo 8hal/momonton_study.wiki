@@ -1,9 +1,31 @@
-## [question bg_js_01] how can i get API KEY for weather app?
-## [question bg_js_02] what happend i use querySelector with 2 selectors?
-## [question bg_js_03] what is the fetch?
-## [question bg_js_04] what is the units=metric?
-## [question bg_js_05] what is the .then?
-## [question bg_js_06] what is the =>?
+## [question weather_js_01] how can i get API KEY for weather app?
+## [question weather_js_02] what happend i use querySelector with 2 selectors?
+## [question weather_js_03] what is the fetch?
+### [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+- The Fetch API provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline, such as requests and responses. 
+- It also provides a global fetch() method that provides an easy, logical way to fetch resources asynchronously across the network.
+> - Here we are fetching a JSON file across the network and print it to the console. 
+> - The simplest use of fetch() takes one argument — the path to the resource you want to fetch — and returns a promise containing the response (a Response object).
+```
+fetch('http://example.com/movies.json')
+  .then(function(response) {
+    return response.json();
+  })
+  .then(function(myJson) {
+    console.log(JSON.stringify(myJson));
+  });
+```
+## [question weather_js_04] what is the units=metric?
+### [Current weather data](https://openweathermap.org/current)
+- For temperature in Celsius use units=metric
+> Examples of API calls:
+> - standard `api.openweathermap.org/data/2.5/find?q=London`
+> - metric `api.openweathermap.org/data/2.5/find?q=London&units=metric`
+> - imperial `api.openweathermap.org/data/2.5/find?q=London&units=imperial`
+
+## [question weather_js_05] what is the .then?
+- It's the part of answer for question weather_js_03.
+## [question weather_js_06] what is the =>?
 ### [Arrow Functions](https://www.w3schools.com/js/js_es6.asp)
 - Arrow functions allows a short syntax for writing function expressions.
 - You don't need the function keyword, the return keyword, and the curly brackets.
@@ -15,12 +37,12 @@ var x = function(x, y) {
 // ES6
 const x = (x, y) => x * y;
 ```
-## [question bg_js_07] what is the JSON.parse()?
+## [question weather_js_07] what is the JSON.parse()?
 ### [JSON.parse()](https://www.w3schools.com/js/js_json_parse.asp)
 - A common use of JSON is to exchange data to/from a web server.
 - When receiving data from a web server, the data is always a string.
 - Parse the data with JSON.parse(), and the data becomes a JavaScript object.
-## [question bg_js_08] what is the JSON.stringify()?
+## [question weather_js_08] what is the JSON.stringify()?
 ### [JSON.stringify()](https://www.w3schools.com/js/js_json_stringify.asp)
 - A common use of JSON is to exchange data to/from a web server.
 - When sending data to a web server, the data has to be a string.
@@ -33,7 +55,7 @@ const x = (x, y) => x * y;
 `{"name":"John","age":30,"city":"New York"}`
 
 [Example](https://www.w3schools.com/js/tryit.asp?filename=tryjson_stringify)
-## [question bg_js_09] what is the navigator.geolocation.getCurrentPosition?
+## [question weather_js_09] what is the navigator.geolocation.getCurrentPosition?
 
 ### [navigator](https://www.w3schools.com/jsref/obj_navigator.asp)
 - The navigator object contains information about the browser.
@@ -43,4 +65,3 @@ const x = (x, y) => x * y;
 
 ### [navigator.geolocation.getCurrentPosition(Geolocation object)](https://www.w3schools.com/jsref/obj_geolocation.asp)
 - Returns the current position of the device
-
