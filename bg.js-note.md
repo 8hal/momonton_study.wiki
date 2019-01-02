@@ -5,6 +5,10 @@
 ## [question bg_js_05] what is the .then?
 ## [question bg_js_06] what is the =>?
 ## [question bg_js_07] what is the JSON.parse()?
+### [JSON.parse()](https://www.w3schools.com/js/js_json_parse.asp)
+- A common use of JSON is to exchange data to/from a web server.
+- When receiving data from a web server, the data is always a string.
+- Parse the data with JSON.parse(), and the data becomes a JavaScript object.
 ## [question bg_js_08] what is the JSON.stringify()?
 ### [JSON.stringify()](https://www.w3schools.com/js/js_json_stringify.asp)
 - A common use of JSON is to exchange data to/from a web server.
