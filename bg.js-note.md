@@ -7,15 +7,14 @@
 ### [Arrow Functions](https://www.w3schools.com/js/js_es6.asp)
 - Arrow functions allows a short syntax for writing function expressions.
 - You don't need the function keyword, the return keyword, and the curly brackets.
-> Example
-
-`// ES5
+```
+// ES5
 var x = function(x, y) {
    return x * y;
-}`
-
-`// ES6
-const x = (x, y) => x * y;`
+}
+// ES6
+const x = (x, y) => x * y;
+```
 ## [question bg_js_07] what is the JSON.parse()?
 ### [JSON.parse()](https://www.w3schools.com/js/js_json_parse.asp)
 - A common use of JSON is to exchange data to/from a web server.
