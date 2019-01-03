@@ -1,5 +1,12 @@
 ## [question weather_js_01] how can i get API KEY for weather app?
+### [How to start](https://openweathermap.org/appid)
+- Sign up and get an API key (APPID) on your account page.
+- It takes up to 1 hour to activate your API key. We send you a confirmation email as your API key is ready to work.
+
 ## [question weather_js_02] what happend i use querySelector with 2 selectors?
+### [querySelector()](http://javacpro.tistory.com/36)
+- selector01 의 하위 요소 중 selector02를 찾아 return 한다.
+
 ## [question weather_js_03] what is the fetch?
 ### [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 - The Fetch API provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline, such as requests and responses. 
