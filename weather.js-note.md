@@ -64,8 +64,10 @@ const x = (x, y) => x * y;
 - The geolocation property returns a Geolocation object that can be used to locate the user's position
 
 ### [navigator.geolocation.getCurrentPosition(Geolocation object)](https://www.w3schools.com/jsref/obj_geolocation.asp)
-- Returns the current position of the device
-
+- Returns the current position of the device  
+***
+  
+  
 
 ***
 ## More things for [question weather_js_03]
