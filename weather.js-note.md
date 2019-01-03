@@ -83,4 +83,19 @@ T.get('search/tweets', params, function(err, data, response) {
 })
 ```
 
-[Promise]
+### [Using Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)
+- A Promise is an object representing the eventual completion or failure of an asynchronous operation.
+> - With modern functions, we attach our callbacks to the returned promises instead, forming a promise chain:
+```
+doSomething()
+.then(function(result) {
+  return doSomethingElse(result);
+})
+.then(function(newResult) {
+  return doThirdThing(newResult);
+})
+.then(function(finalResult) {
+  console.log('Got the final result: ' + finalResult);
+})
+.catch(failureCallback);
+```
