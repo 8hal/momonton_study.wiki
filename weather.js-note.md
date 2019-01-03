@@ -65,3 +65,20 @@ const x = (x, y) => x * y;
 
 ### [navigator.geolocation.getCurrentPosition(Geolocation object)](https://www.w3schools.com/jsref/obj_geolocation.asp)
 - Returns the current position of the device
+
+
+***
+## More things for [question weather_js_03]
+[Call back](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced)
+- A callback is a function that is to be executed after another function has finished executing — hence the name ‘call back’.
+```
+T.get('search/tweets', params, function(err, data, response) {
+  if(!err){
+    // This is where the magic will happen
+  } else {
+    console.log(err);
+  }
+})
+```
+
+[Promise]
