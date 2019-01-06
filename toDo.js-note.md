@@ -18,3 +18,6 @@ items.forEach(function(item){
 ## [question_toDo_js_03] What is push?
 ### [Array.prototype.push()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 ## [question_toDo_js_04] What is preventDefault()?
+
+more things
+##(https://www.w3schools.com/js/js_htmldom_navigation.asp)
