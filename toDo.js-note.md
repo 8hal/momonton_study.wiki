@@ -11,7 +11,7 @@ items.forEach(function(item){
 });
 ```
 ## [question_toDo_js_02] What is appendChild?
-[appendChild()](https://www.w3schools.com/jsref/met_node_appendchild.asp)
+### [appendChild()](https://www.w3schools.com/jsref/met_node_appendchild.asp)
 - The appendChild() method appends a node as the last child of a node.
 - You can also use this method to move an element from one element to another (See "More Examples").
 
